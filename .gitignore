@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+whisper_env/
+
+# Output
+results/
+
+# Media files
+*.mp3
+*.mp4
+*.wav
+
+# OS
+.DS_Store
